@@ -14,6 +14,8 @@
   <a href="https://ds500.paiml.com/learn/applied-program/rust-fundamentals"><img src="resources/applied-program.png" alt="Banner" /></a>
 </p>
 
+**Free webinar:** [Set up Rust in 45 minutes](https://ds500.paiml.com/events/rust-webinar/)
+
 An 8-week, project-based, beginner program that teaches core Rust from scratch by building a real command-line tool. No prior Rust experience required — ship a working, tested CLI you can put on your resume. **Add to your calendar and start building**
 
 <div align="center">
@@ -96,11 +98,11 @@ If you've never used a terminal before, start here: [Linux and Bash for Data Eng
 
 
 * [Meet your instructor](https://ds500.paiml.com/course/g6u1k/1/1/1) · [Coursera](https://www.coursera.org/learn/rust-fundamentals)
-* [Installing RUST](https://ds500.paiml.com/course/g6u1k/1/1/4) · [Coursera](https://www.coursera.org/learn/rust-fundamentals)
-* [Overview of visual studio code](https://ds500.paiml.com/course/g6u1k/1/1/5) · [Coursera](https://www.coursera.org/learn/rust-fundamentals)
-* [Enabling the RUST Analyzer](https://ds500.paiml.com/course/g6u1k/1/1/6) · [Coursera](https://www.coursera.org/learn/rust-fundamentals)
-* [Using the RUST Analyzer](https://ds500.paiml.com/course/g6u1k/1/1/7) · [Coursera](https://www.coursera.org/learn/rust-fundamentals)
-* [Fundamentals of Codespaces](https://ds500.paiml.com/course/g6u1k/1/3/2) · [Coursera](https://www.coursera.org/learn/rust-fundamentals)
+* [Installing RUST](https://ds500.paiml.com/course/g6u1k/1/1/4) · [Coursera](https://www.coursera.org/learn/rust-fundamentals) · [FREE](https://ds500.paiml.com/videos/5sia4/)
+* [Overview of visual studio code](https://ds500.paiml.com/course/g6u1k/1/1/5) · [Coursera](https://www.coursera.org/learn/rust-fundamentals) · [FREE](https://ds500.paiml.com/videos/zppkt/)
+* [Enabling the RUST Analyzer](https://ds500.paiml.com/course/g6u1k/1/1/6) · [Coursera](https://www.coursera.org/learn/rust-fundamentals) · [FREE](https://ds500.paiml.com/videos/t3ml4/)
+* [Using the RUST Analyzer](https://ds500.paiml.com/course/g6u1k/1/1/7) · [Coursera](https://www.coursera.org/learn/rust-fundamentals) · [FREE](https://ds500.paiml.com/videos/rf72q/)
+* [Fundamentals of Codespaces](https://ds500.paiml.com/course/g6u1k/1/3/2) · [Coursera](https://www.coursera.org/learn/rust-fundamentals) · [FREE](https://ds500.paiml.com/videos/2phia/)
 * [Why consider version control](https://ds500.paiml.com/course/mywlj/1/1/4) · [Coursera](https://www.coursera.org/learn/github-zero)
 * [Repository concepts](https://ds500.paiml.com/course/mywlj/1/1/5) · [Coursera](https://www.coursera.org/learn/github-zero)
 * [The GIT command line tool](https://ds500.paiml.com/course/mywlj/1/2/2) · [Coursera](https://www.coursera.org/learn/github-zero)
